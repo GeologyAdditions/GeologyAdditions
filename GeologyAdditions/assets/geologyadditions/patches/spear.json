@@ -26,12 +26,12 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "remove",
       "path": "/client/texturesByType/*"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/@spear-(copper|tinbronze|bismuthbronze|blackbronze)",
       "value": {
@@ -119,13 +119,13 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/variantgroups/1/states/-",
       "value": "diorite"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/spear-generic-diorite",
       "value": {
@@ -219,13 +219,13 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/variantgroups/1/states/-",
       "value": "gabbro"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/spear-generic-gabbro",
       "value": {
@@ -319,13 +319,13 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/variantgroups/1/states/-",
       "value": "jade"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/spear-generic-jade",
       "value": {
@@ -419,13 +419,13 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/variantgroups/1/states/-",
       "value": "jasper"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/spear-generic-jasper",
       "value": {
@@ -519,13 +519,13 @@
       }
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/variantgroups/1/states/-",
       "value": "quartzite"
    },
    {
-      "file": "game:entities/spear.json",
+      "file": "game:entities/nonliving/projectile/spear.json",
       "op": "addmerge",
       "path": "/client/texturesByType/spear-generic-quartzite",
       "value": {
